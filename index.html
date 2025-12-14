@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hollande Picks | هولاند بيكس</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: color 0.3s ease, background-color 0.3s ease;
+        }
+        body {
+            background-color: #f9f7f2;
+            color: #333;
+            line-height: 1.7;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        body[dir="rtl"] {
+            font-family: 'Segoe UI', Tahoma, 'Arial', sans-serif;
+        }
+        .lang-switcher {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            background: #2a5c8b;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .lang-btn:hover {
+            background-color: #1e456c;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 1px solid #e0d8c9;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 2.8rem;
+            color: #2a5c8b;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: #d4a762;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            font-size: 0.95rem;
+            color: #666;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 50px 0;
+            flex-wrap: wrap;
+        }
+        .icon-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            min-width: 220px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .icon-button i {
+            margin-right: 12px;
+            font-size: 1.4rem;
+        }
+        body[dir="rtl"] .icon-button i {
+            margin-right: 0;
+            margin-left: 12px;
+        }
+        .btn-instagram {
+            background: linear-gradient(45deg, #405DE6, #5851DB, #833AB4, #C13584, #E1306C, #FD1D1D);
+            color: white;
+        }
+        .btn-email {
+            background-color: #2a5c8b;
+            color: white;
+        }
+        .icon-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+        .btn-instagram:hover {
+            background: linear-gradient(45deg, #FD1D1D, #E1306C, #C13584, #833AB4, #5851DB, #405DE6);
+        }
+        .btn-email:hover {
+            background-color: #1e456c;
+        }
+        .about, .contact {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 800px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        h2 {
+            color: #2a5c8b;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #d4a762;
+        }
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 25px;
+            border-top: 1px solid #e0d8c9;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .lang-ar {
+            display: none;
+        }
+        body[lang="ar"] .lang-en {
+            display: none;
+        }
+        body[lang="ar"] .lang-ar {
+            display: block;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .icon-button { min-width: 90%; margin-bottom: 15px; }
+            .button-container { flex-direction: column; align-items: center; }
+            .stats { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body lang="en" dir="ltr">
+    <div class="lang-switcher">
+        <button class="lang-btn" onclick="switchLanguage('ar')">العربية</button>
+    </div>
+
+    <header>
+        <h1><span class="lang-en">Hollande Picks</span><span class="lang-ar">هولاند بيكس</span></h1>
+        <p class="tagline"><span class="lang-en">Curated Dutch Goods | Based in Hoceima</span><span class="lang-ar">بضائع هولندية مختارة | مقرنا في الحسيمة</span></p>
+        <p><span class="lang-en">Your source for authentic products from Holland.</span><span class="lang-ar">مصدرك لمنتجات أصلية من هولندا.</span></p>
+
+        <div class="stats">
+            <div class="stat-item"><strong>0</strong><br><span class="lang-en">Publications</span><span class="lang-ar">منشورات</span></div>
+            <div class="stat-item"><strong>5</strong><br><span class="lang-en">Followers</span><span class="lang-ar">متابعون</span></div>
+            <div class="stat-item"><strong>8</strong><br><span class="lang-en">Subvlefs</span><span class="lang-ar">مشتركون</span></div>
+        </div>
+    </header>
+
+    <main>
+        <div class="button-container">
+            <a href="https://www.instagram.com/hollande_picks" target="_blank" class="icon-button btn-instagram">
+                <i class="fab fa-instagram"></i> <span class="lang-en">Follow on Instagram</span><span class="lang-ar">تابعنا على إنستغرام</span>
+            </a>
+            <a href="mailto:bybsra30@gmail.com" class="icon-button btn-email">
+                <i class="fas fa-envelope"></i> <span class="lang-en">Email Us</span><span class="lang-ar">راسلنا عبر البريد</span>
+            </a>
+        </div>
+
+        <section class="about">
+            <h2><span class="lang-en">About Our Store</span><span class="lang-ar">عن متجرنا</span></h2>
+            <p class="lang-en">Welcome to <strong>Hollande Picks</strong>, your curated gateway to authentic Dutch products. We bring a selection of quality goods directly from Holland to Hoceima.</p>
+            <p class="lang-ar">مرحبًا بكم في <strong>هولاند بيكس</strong>، بوابتكم المختارة للمنتجات الهولندية الأصيلة. نقدم مجموعة مختارة من البضائع عالية الجودة مباشرة من هولندا إلى الحسيمة.</p>
+        </section>
+
+        <section class="contact">
+            <h2><span class="lang-en">Get In Touch</span><span class="lang-ar">تواصل معنا</span></h2>
+            <p class="lang-en">Have questions about our products or orders? The fastest way to reach us is by clicking the <strong>"Email Us"</strong> button above. You can also follow our latest picks and updates on Instagram.</p>
+            <p class="lang-ar">هل لديك أسئلة حول منتجاتنا أو طلباتك؟ أسرع طريقة للوصول إلينا هي النقر على زر <strong>"راسلنا عبر البريد"</strong> أعلاه. يمكنك أيضًا متابعة أحدث منتجاتنا وتحديثاتنا على إنستغرام.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><span class="lang-en">© 2025 Hollande Picks. All rights reserved. | Based in Hoceima</span><span class="lang-ar">© 2025 هولاند بيكس. جميع الحقوق محفوظة. | مقرنا في الحسيمة</span></p>
+        <p><span class="lang-en">This website is a simple demo. For a full online store, consider platforms like Shopify.</span><span class="lang-ar">هذا الموقع عبارة عن نموذج بسيط. لإنشاء متجر إلكتروني كامل، يُنظر في استخدام منصات مثل Shopify.</span></p>
+    </footer>
+
+    <script>
+        function switchLanguage(langCode) {
+            const body = document.body;
+            const button = document.querySelector('.lang-btn');
+
+            if (langCode === 'ar') {
+                body.setAttribute('lang', 'ar');
+                body.setAttribute('dir', 'rtl');
+                button.textContent = 'English';
+                button.onclick = function() { switchLanguage('en'); };
+            } else {
+                body.setAttribute('lang', 'en');
+                body.setAttribute('dir', 'ltr');
+                button.textContent = 'العربية';
+                button.onclick = function() { switchLanguage('ar'); };
+            }
+        }
+    </script>
+</body>
+</html>
